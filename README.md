@@ -106,7 +106,15 @@ and transformation** to **analysis, visualization, and business insights**.
 </details>
 
 <br>
+<details>
+<summary>🗄️ SQL Projects</summary>
 
+- [3.0 Project Sakila1](https://github.com/hamadaa-hmed/3.0_Project_Sakila1_SQL)
+- [3.1 Project Sakila2](https://github.com/hamadaa-hmed/3.1_Project_Sakila2_SQL)
+- [3.2 Project Healthcare](https://github.com/hamadaa-hmed/3.2_Project_Healthcare_SQL)
+- [3.3 Project Banking](https://github.com/hamadaa-hmed/3.3_Project_Banking_SQL)
+
+</details>
 <details>
 <summary><strong>🐍 Python & SQL Projects</strong></summary>
 
